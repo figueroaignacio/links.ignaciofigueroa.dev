@@ -1,56 +1,89 @@
-/* Grid background — matches ignaciofigueroa.dev */
 .background {
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 0;
-}
-
-.background::before {
-  content: '';
-  position: absolute;
-  inset: 0;
   background-image:
     linear-gradient(var(--grid-color) 1px, transparent 1px),
     linear-gradient(90deg, var(--grid-color) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 
-.background__noise {
-  position: absolute;
+.grain {
+  position: fixed;
   inset: 0;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
-  opacity: 0.025;
+  z-index: 2;
   pointer-events: none;
-}
-
-/* Subtle radial vignette so centre feels lit */
-.background__gradient--1 {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(
-    ellipse 80% 60% at 50% -10%,
-    rgba(138, 180, 248, 0.04) 0%,
-    transparent 70%
-  );
-}
-
-.background__gradient--2 {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(
-    ellipse 60% 50% at 50% 110%,
-    rgba(138, 180, 248, 0.02) 0%,
-    transparent 70%
-  );
+  opacity: var(--grain-opacity);
+  mix-blend-mode: var(--grain-blend);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0.4 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 240px 240px;
 }
 
 .linktree {
   position: relative;
+  isolation: isolate;
   z-index: 1;
   width: 100%;
-  max-width: 440px;
+  min-height: calc(100dvh - 2rem);
   display: flex;
   flex-direction: column;
   gap: var(--space-xl);
+  padding: var(--space-2xl) var(--space-lg) var(--space-xl);
+  overflow: hidden;
+  border-radius: var(--radius-2xl);
+  background: var(--wave-base);
+  box-shadow: var(--frame-shadow);
+}
+
+.linktree > * {
+  position: relative;
+  width: 100%;
+  max-width: 30rem;
+  margin-inline: auto;
+}
+
+.hero-waves {
+  position: absolute;
+  inset: -35%;
+  z-index: -1;
+  filter: blur(48px);
+  pointer-events: none;
+}
+
+.hero-waves::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 20%, var(--wave-scrim) 55%, transparent 90%);
+}
+
+.hero-waves span {
+  position: absolute;
+  inset: 0;
+  border-radius: 45%;
+}
+
+.hero-waves span:nth-child(1) {
+  background: conic-gradient(
+    from 210deg at 30% 40%,
+    var(--wave-base),
+    var(--wave-fold) 25%,
+    var(--wave-base) 45%,
+    var(--wave-deep) 70%,
+    var(--wave-base)
+  );
+}
+
+.hero-waves span:nth-child(2) {
+  background: radial-gradient(
+    60% 45% at 70% 60%,
+    var(--wave-deep),
+    var(--wave-fold) 45%,
+    transparent 75%
+  );
+}
+
+.hero-waves span:nth-child(3) {
+  background: radial-gradient(35% 30% at 65% 30%, var(--wave-glow), transparent 70%);
 }

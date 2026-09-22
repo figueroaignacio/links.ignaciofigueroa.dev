@@ -1,6 +1,8 @@
 .profile {
-  text-align: center;
-  padding: var(--space-lg) 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: var(--space-sm);
 }
 
 .profile__avatar-wrapper {
@@ -10,67 +12,44 @@
 }
 
 .profile__avatar {
-  width: 96px;
-  height: 96px;
+  width: 4rem;
+  height: 4rem;
   border-radius: var(--radius-full);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--border);
   object-fit: cover;
-  transition: var(--transition-normal);
-  box-shadow: var(--shadow-lg);
+  transition: transform var(--transition-normal);
+  box-shadow: 0 12px 32px -16px oklch(0% 0 0 / 0.6);
 }
 
 .profile__avatar:hover {
   transform: scale(1.04);
-  border-color: rgba(138, 180, 248, 0.3);
-  box-shadow: 0 0 0 4px rgba(138, 180, 248, 0.08), var(--shadow-lg);
 }
 
 .profile__status {
   position: absolute;
-  bottom: 4px;
-  right: 4px;
-  width: 14px;
-  height: 14px;
-  background: linear-gradient(135deg, #22c55e, #16a34a);
-  border: 2px solid var(--color-bg);
+  bottom: 2px;
+  right: 2px;
+  width: 0.75rem;
+  height: 0.75rem;
+  background: oklch(76.9% 0.118 148.9);
+  border: 2px solid var(--wave-base);
   border-radius: var(--radius-full);
-  animation: pulse 2.5s ease-in-out infinite;
 }
 
-@keyframes pulse {
-  0%,
-  100% {
-    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.35);
-  }
-  50% {
-    box-shadow: 0 0 0 5px rgba(34, 197, 94, 0);
-  }
-}
-
-/* Playfair Display for the name — matches ignaciofigueroa.dev headings */
 .profile__name {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: 1.85rem;
-  font-weight: 400;
-  font-style: italic;
-  letter-spacing: -0.01em;
-  margin-bottom: var(--space-xs);
+  font-family: var(--font-sans);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
   color: var(--foreground);
 }
 
 .profile__role {
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.825rem;
+  font-family: var(--font-sans);
+  font-size: 15px;
   font-weight: 400;
-  color: var(--muted);
-  margin-bottom: var(--space-sm);
-  letter-spacing: 0.01em;
-}
-
-.profile__bio {
-  font-size: 0.875rem;
-  color: var(--color-text-secondary);
-  max-width: 300px;
-  margin: 0 auto;
   line-height: 1.6;
+  color: var(--muted-strong);
+  margin-top: var(--space-sm);
 }

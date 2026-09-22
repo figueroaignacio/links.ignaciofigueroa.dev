@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ignacio Figueroa | Fullstack Developer & AI Engineer</title>
+    <title>Ignacio Figueroa · Links</title>
     <meta
       name="description"
-      content="Hub central de Ignacio Figueroa. Accede a mi portfolio profesional, servicios de desarrollo de software y proyectos de IA." />
+      content="Todos los links de Ignacio Figueroa en un solo lugar: portfolio, asistente de IA, fotos, GitHub, LinkedIn y CV." />
     <meta name="author" content="Ignacio Figueroa" />
     <meta property="og:title" content="Ignacio Figueroa | Links" />
     <meta
       property="og:description"
-      content="Desarrollador Fullstack especializado en IA y Performance. Explora mi trabajo." />
+      content="Frontend engineer en Buenos Aires. Portfolio, asistente, fotos y dónde encontrarme." />
     <meta
       property="og:image"
       content="https://links.ignaciofigueroa.dev/assets/og-image.png" />
@@ -20,16 +20,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Playfair+Display:ital,wght@0,400;1,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
       rel="stylesheet" />
     <link rel="stylesheet" href="./index.css" />
   </head>
   <body>
-    <div class="background">
-      <div class="background__gradient background__gradient--1"></div>
-      <div class="background__gradient background__gradient--2"></div>
-      <div class="background__noise"></div>
-    </div>
+    <div class="background" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
 
     <div class="lang-switcher">
       <a href="./en.html" class="lang-switcher__link">EN</a>
@@ -42,16 +39,21 @@
     </div>
 
     <main class="linktree">
+      <div class="hero-waves" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
       <header class="profile">
         <div class="profile__avatar-wrapper">
           <img
             class="profile__avatar"
-            src="https://github.com/figueroaignacio.png"
+            src="https://ignaciofigueroa.dev/images/profile-photo.webp"
             alt="Ignacio Figueroa" />
           <span class="profile__status"></span>
         </div>
         <h1 class="profile__name">Ignacio Figueroa</h1>
-        <h2 class="profile__role">Fullstack & AI Developer</h2>
+        <h2 class="profile__role">Frontend Engineer</h2>
       </header>
 
       <section class="links-section">
@@ -131,8 +133,8 @@
             <div class="link__icon-wrapper link__icon-wrapper--gradient">
               <img
                 src="./assets/camera.svg"
-                class="link__icon"
-                alt="Assistant" />
+                class="link__icon link__icon--monochrome"
+                alt="Camera" />
             </div>
             <div class="link__content">
               <span class="link__title">Pics</span>
@@ -258,8 +260,17 @@
       </section>
 
       <footer class="footer">
-        <p class="footer__text">&copy; 2026 Ignacio Figueroa</p>
-        <p class="footer__subtext">Crafted with pure HTML & CSS</p>
+        <p class="footer__text">
+          powered by
+          <a
+            href="https://nachui.tech"
+            class="footer__link"
+            target="_blank"
+            rel="noopener noreferrer"
+            >NachUI</a
+          >
+        </p>
+        <p class="footer__subtext">html &amp; css, nada más</p>
       </footer>
     </main>
     <script type="module" src="js/script.js"></script>
