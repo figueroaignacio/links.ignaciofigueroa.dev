@@ -1,32 +1,26 @@
 .lang-switcher {
-  position: fixed;
-  top: var(--space-xl);
-  right: var(--space-xl);
   display: flex;
-  align-items: center;
-  gap: var(--space-xs);
-  z-index: 10;
+  padding: 3px;
+  border-radius: var(--radius-md);
+  background: var(--well);
+  box-shadow: var(--relief-well);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .lang-switcher__link {
-  color: var(--muted);
-  text-decoration: none;
-  text-underline-offset: 4px;
-  transition: color var(--transition-fast);
+  padding: 5px 11px;
+  border-radius: calc(var(--radius-md) - 3px);
+  color: var(--muted-foreground);
+  transition: color var(--transition);
 }
 
 .lang-switcher__link:hover {
   color: var(--foreground);
-  text-decoration: underline;
 }
 
 .lang-switcher__link--active {
+  background: var(--card);
+  box-shadow: var(--elevation-sm);
   color: var(--foreground);
-}
-
-.lang-switcher__separator {
-  color: var(--muted);
-  user-select: none;
 }

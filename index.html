@@ -4,275 +4,131 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ignacio Figueroa · Links</title>
-    <meta
-      name="description"
-      content="Todos los links de Ignacio Figueroa en un solo lugar: portfolio, asistente de IA, fotos, GitHub, LinkedIn y CV." />
+    <meta name="description" content="Todos los links de Ignacio Figueroa en un solo lugar: portfolio, asistente de IA, GitHub, LinkedIn y CV." />
     <meta name="author" content="Ignacio Figueroa" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#070707" media="(prefers-color-scheme: dark)" />
     <meta property="og:title" content="Ignacio Figueroa | Links" />
-    <meta
-      property="og:description"
-      content="Frontend engineer en Buenos Aires. Portfolio, asistente, fotos y dónde encontrarme." />
-    <meta
-      property="og:image"
-      content="https://links.ignaciofigueroa.dev/assets/og-image.png" />
+    <meta property="og:description" content="AI product engineer en Buenos Aires. Portfolio, asistente y dónde encontrarme." />
+    <meta property="og:image" content="https://links.ignaciofigueroa.dev/assets/og-image.png" />
     <meta property="og:url" content="https://links.ignaciofigueroa.dev" />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="alternate" hreflang="es" href="https://links.ignaciofigueroa.dev" />
+    <link rel="alternate" hreflang="en" href="https://links.ignaciofigueroa.dev/en.html" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&family=DM+Mono:wght@400;500&family=Hanken+Grotesk:wght@400;500;600&display=swap"
       rel="stylesheet" />
     <link rel="stylesheet" href="./index.css" />
   </head>
   <body>
-    <div class="background" aria-hidden="true"></div>
-    <div class="grain" aria-hidden="true"></div>
-
-    <div class="lang-switcher">
-      <a href="./en.html" class="lang-switcher__link">EN</a>
-      <span class="lang-switcher__separator">/</span>
-      <a
-        href="./index.html"
-        class="lang-switcher__link lang-switcher__link--active"
-        >ES</a
-      >
-    </div>
-
-    <main class="linktree">
-      <div class="hero-waves" aria-hidden="true">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-      <header class="profile">
-        <div class="profile__avatar-wrapper">
+    <div class="page">
+      <header class="topbar">
+        <div class="identity">
           <img
             class="profile__avatar"
-            src="https://ignaciofigueroa.dev/images/profile-photo.webp"
+            src="./assets/profile-photo.webp"
+            width="40"
+            height="40"
             alt="Ignacio Figueroa" />
-          <span class="profile__status"></span>
+          <p class="identity__text">
+            <span class="identity__name">Ignacio Figueroa</span>
+            <span class="identity__role mono">AI Product Engineer</span>
+          </p>
         </div>
-        <h1 class="profile__name">Ignacio Figueroa</h1>
-        <h2 class="profile__role">Frontend Engineer</h2>
+        <div class="topbar__actions">
+          <span class="location"><span class="location__dot"></span>Buenos Aires</span>
+          <nav class="lang-switcher" aria-label="Idioma">
+            <a href="./index.html" class="lang-switcher__link lang-switcher__link--active" aria-current="page" hreflang="es">ES</a>
+            <a href="./en.html" class="lang-switcher__link" hreflang="en">EN</a>
+          </nav>
+        </div>
       </header>
 
-      <section class="links-section">
-        <h2 class="links-section__title">Proyectos</h2>
-        <nav class="links">
-          <a
-            href="https://ignaciofigueroa.dev/es"
-            class="link"
-            target="_blank"
-            rel="noopener noreferrer">
-            <div class="link__icon-wrapper link__icon-wrapper--gradient">
-              <img
-                src="./assets/globe.svg"
-                class="link__icon link__icon--monochrome"
-                alt="Globe" />
-            </div>
-            <div class="link__content">
-              <span class="link__title">Sitio Web</span>
-              <span class="link__description"
-                >Explora mis proyectos y experiencia</span
-              >
-            </div>
-            <img
-              src="./assets/arrow-up-right.svg"
-              class="link__arrow"
-              alt="Arrow up right" />
+      <main class="bento">
+        <section class="island intro">
+          <div>
+            <p class="mono">Hola, soy Ignacio</p>
+            <h1 class="intro__title">Construyo la parte del producto que la gente toca.</h1>
+            <p class="intro__lead">AI product engineer en Buenos Aires. Design systems con React y Next.js, backends en NestJS y NachUI, mi sistema de componentes open source.</p>
+          </div>
+          <a href="https://reclee.com" class="now" target="_blank" rel="noopener noreferrer">
+            <span class="chip">Ahora</span>
+            <span>Trabajando en <strong>reclee.com</strong></span>
           </a>
-          <a
-            href="https://services.ignaciofigueroa.dev/es"
-            class="link"
-            target="_blank"
-            rel="noopener noreferrer">
-            <div class="link__icon-wrapper link__icon-wrapper--gradient">
-              <img
-                src="./assets/portfolio.svg"
-                class="link__icon link__icon--monochrome"
-                alt="Portfolio" />
-            </div>
-            <div class="link__content">
-              <span class="link__title">Mis servicios</span>
-              <span class="link__description"
-                >Contrata mis servicios de desarrollo</span
-              >
-            </div>
-            <img
-              src="./assets/arrow-up-right.svg"
-              class="link__arrow"
-              alt="Arrow up right" />
+        </section>
+
+        <a href="https://ignaciofigueroa.dev/es" class="tile tile--site" target="_blank" rel="noopener noreferrer">
+          <span class="icon-well"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg></span>
+          <span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></span>
+          <span>
+            <span class="mono">ignaciofigueroa.dev</span>
+            <span class="tile__title">Sitio web</span>
+            <span class="tile__text">Explorá mis proyectos y experiencia</span>
+          </span>
+        </a>
+
+        <a href="https://ignaciofigueroa.dev/es?chat=open" class="tile tile--assistant" target="_blank" rel="noopener noreferrer">
+          <span>
+            <span class="mono">Asistente virtual IA</span>
+            <span class="tile__title">¿Qué querés saber de Ignacio?</span>
+          </span>
+          <span class="prompt">
+            Preguntale al asistente
+            <span class="prompt__send"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5" /><path d="m5 12 7-7 7 7" /></svg></span>
+          </span>
+        </a>
+
+        <a href="https://ignaciofigueroa.dev/pdf/cv_ignacio_figueroa_desarrollador_fullstack.pdf" class="tile tile--cv" target="_blank" rel="noopener noreferrer">
+          <span class="icon-well"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /><path d="M16 13H8M16 17H8" /></svg></span>
+          <span class="tile__body">
+            <span class="tile__title">CV en español</span>
+            <span class="tile__text">PDF · descargá mi currículum</span>
+          </span>
+          <span class="go"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12" /><path d="m6 11 6 6 6-6" /></svg></span>
+        </a>
+
+        <nav class="island socials" aria-label="Redes">
+          <a href="https://github.com/figueroaignacio" class="social" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /><path d="M9 18c-4.51 2-5-2-7-2" /></svg>
+            <span>
+              <span class="social__name">GitHub</span>
+              <span class="mono">figueroaignacio</span>
+            </span>
           </a>
-          <a
-            href="https://ignaciofigueroa.dev/es?chat=open"
-            class="link"
-            target="_blank"
-            rel="noopener noreferrer">
-            <div class="link__icon-wrapper link__icon-wrapper--gradient">
-              <img
-                src="./assets/portfolio-assistant.svg"
-                class="link__icon"
-                alt="Assistant" />
-            </div>
-            <div class="link__content">
-              <span class="link__title">Asistente Virtual IA</span>
-              <span class="link__description"
-                >Chatea con mi asistente inteligente</span
-              >
-            </div>
-            <img
-              src="./assets/arrow-up-right.svg"
-              class="link__arrow"
-              alt="Arrow up right" />
+          <a href="https://linkedin.com/in/figueroa-ignacio" class="social" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" /></svg>
+            <span>
+              <span class="social__name">LinkedIn</span>
+              <span class="mono">figueroa-ignacio</span>
+            </span>
           </a>
-          <a
-            href="https://pics.ignaciofigueroa.dev"
-            class="link"
-            target="_blank"
-            rel="noopener noreferrer">
-            <div class="link__icon-wrapper link__icon-wrapper--gradient">
-              <img
-                src="./assets/camera.svg"
-                class="link__icon link__icon--monochrome"
-                alt="Camera" />
-            </div>
-            <div class="link__content">
-              <span class="link__title">Pics</span>
-              <span class="link__description"
-                >Memorias que quiero recordar para siempre.</span
-              >
-            </div>
-            <img
-              src="./assets/arrow-up-right.svg"
-              class="link__arrow"
-              alt="Arrow up right" />
+          <a href="mailto:contact@ignaciofigueroa.dev" class="social">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
+            <span>
+              <span class="social__name">Email</span>
+              <span class="mono">escribime</span>
+            </span>
+          </a>
+          <a href="https://tiktok.com/@ignaciofigueroa.dev" class="social" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V2a5 5 0 0 0 5 5" /></svg>
+            <span>
+              <span class="social__name">TikTok</span>
+              <span class="mono">tech e IA</span>
+            </span>
           </a>
         </nav>
-      </section>
+      </main>
 
-      <section class="links-section">
-        <h2 class="links-section__title">Conecta conmigo</h2>
-        <nav class="links">
-          <a
-            href="https://github.com/figueroaignacio"
-            class="link"
-            target="_blank"
-            rel="noopener noreferrer">
-            <div class="link__icon-wrapper">
-              <img
-                src="./assets/github.svg"
-                class="link__icon link__icon--monochrome"
-                alt="GitHub" />
-            </div>
-            <div class="link__content">
-              <span class="link__title">GitHub</span>
-              <span class="link__description">Código abierto y proyectos</span>
-            </div>
-            <img
-              src="./assets/arrow-up-right.svg"
-              class="link__arrow"
-              alt="Arrow up right" />
-          </a>
-
-          <a
-            href="https://linkedin.com/in/figueroa-ignacio"
-            class="link"
-            target="_blank"
-            rel="noopener noreferrer">
-            <div class="link__icon-wrapper">
-              <img
-                src="./assets/linkedin.svg"
-                class="link__icon"
-                alt="LinkedIn" />
-            </div>
-            <div class="link__content">
-              <span class="link__title">LinkedIn</span>
-              <span class="link__description">Perfil profesional</span>
-            </div>
-            <img
-              src="./assets/arrow-up-right.svg"
-              class="link__arrow"
-              alt="Arrow up right" />
-          </a>
-
-          <a href="mailto:contact@ignaciofigueroa.dev" class="link">
-            <div class="link__icon-wrapper">
-              <img
-                src="./assets/mail.svg"
-                class="link__icon link__icon--monochrome"
-                alt="Email" />
-            </div>
-            <div class="link__content">
-              <span class="link__title">Email</span>
-              <span class="link__description">contact@ignaciofigueroa.dev</span>
-            </div>
-            <img
-              src="./assets/arrow-up-right.svg"
-              class="link__arrow"
-              alt="Arrow up right" />
-          </a>
-          <a
-            href="https://tiktok.com/@ignaciofigueroa.dev"
-            class="link"
-            target="_blank"
-            rel="noopener noreferrer">
-            <div class="link__icon-wrapper">
-              <img
-                src="./assets/tiktok.svg"
-                class="link__icon link__icon--monochrome"
-                alt="Email" />
-            </div>
-            <div class="link__content">
-              <span class="link__title">TikTok</span>
-              <span class="link__description"
-                >Creo contenido sobre tecnología, IA, herramientas y más</span
-              >
-            </div>
-            <img
-              src="./assets/arrow-up-right.svg"
-              class="link__arrow"
-              alt="Arrow up right" />
-          </a>
-        </nav>
-      </section>
-
-      <section class="links-section">
-        <h2 class="links-section__title">Recursos</h2>
-        <nav class="links">
-          <a
-            href="https://ignaciofigueroa.dev/pdf/cv_ignacio_figueroa_desarrollador_fullstack.pdf"
-            class="link"
-            target="_blank"
-            rel="noopener noreferrer">
-            <div class="link__icon-wrapper">
-              <img src="./assets/resume.svg" class="link__icon" alt="Resume" />
-            </div>
-            <div class="link__content">
-              <span class="link__title">CV en Español</span>
-              <span class="link__description">Descarga mi currículum</span>
-            </div>
-            <img
-              src="./assets/arrow-up-right.svg"
-              class="link__arrow"
-              alt="Arrow up right" />
-          </a>
-        </nav>
-      </section>
-
-      <footer class="footer">
-        <p class="footer__text">
+      <footer class="footer mono">
+        <p>
           powered by
-          <a
-            href="https://nachui.tech"
-            class="footer__link"
-            target="_blank"
-            rel="noopener noreferrer"
-            >NachUI</a
-          >
+          <a href="https://nachui.tech" class="footer__link" target="_blank" rel="noopener noreferrer">NachUI</a>
         </p>
-        <p class="footer__subtext">html &amp; css, nada más</p>
+        <p>html &amp; css, nada más</p>
       </footer>
-    </main>
+    </div>
     <script type="module" src="js/script.js"></script>
   </body>
 </html>
